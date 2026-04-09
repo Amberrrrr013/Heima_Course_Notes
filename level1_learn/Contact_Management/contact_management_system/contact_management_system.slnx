@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="contact_management_system.vcxproj" Id="9c711083-8794-4d32-a04c-ce3ceb164498" />
+</Solution>
